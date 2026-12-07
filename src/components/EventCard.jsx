@@ -8,8 +8,8 @@ const EventCard = ({ id, image, title = 'Event', date = 'TBD', location = 'Onlin
   const registerPath = id ? `/events/${id}/register` : '/events'
 
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-[24px] border border-white/15 bg-white/10 text-left shadow-[0_20px_60px_rgba(31,38,135,0.14)] backdrop-blur-xl transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_26px_72px_rgba(91,95,239,0.2)]">
-      <Link to={detailsPath} className="relative block h-52 overflow-hidden bg-slate-100 dark:bg-slate-900">
+    <article className="group flex flex-col overflow-hidden rounded-lg border border-surface bg-surface text-left shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-soft">
+      <Link to={detailsPath} className="relative block h-48 overflow-hidden bg-slate-100 dark:bg-slate-900">
         <img src={image || defaultImg} alt={title} className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
         <div className="absolute inset-0 bg-gradient-to-t from-slate-950/60 via-transparent to-transparent" />
         <span className="absolute left-3 top-3 inline-flex items-center rounded-full border border-white/20 bg-white/12 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] text-white shadow-lg backdrop-blur-md">
